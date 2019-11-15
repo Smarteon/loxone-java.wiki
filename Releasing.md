@@ -11,6 +11,6 @@ signing.keyId=... # private key ID
 signing.password=... # private key password
 signing.secretKeyRingFile=... # path to the keyring
 ```
-2. Run `./gradlew release` (beware gradle now runs only under java 8)
+2. Run `./gradlew release` (use java 8 since we want to allow this library be binary compatible with 8)
 3. Go to [Sonatype nexus](https://oss.sonatype.org) and follow the [promotion procedure](http://central.sonatype.org/pages/releasing-the-deployment.html)
 4. Publish the [release](https://github.com/Smarteon/loxone-java/releases) in github
